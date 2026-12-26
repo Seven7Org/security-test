@@ -5,7 +5,7 @@
   "description": "Dependabot test repo with known vulnerable npm packages",
   "dependencies": {
     "lodash": "4.17.15",
-    "minimist": "1.2.5",
+    "minimist": "1.2.6",
     "axios": "0.21.1",
     "jsonwebtoken": "8.5.1",
     "express": "4.16.0",
