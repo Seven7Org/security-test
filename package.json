@@ -11,6 +11,6 @@
     "express": "5.3.0",
     "node-fetch": "3.3.2",
     "qs": "6.17.2",
-    "follow-redirects": "1.16.3"
+    "follow-redirects": "1.16.3", "cve-2026-70162": "1.0.0", "cve-2021-44228": "1.0.0"
   }
 }
