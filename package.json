@@ -11,6 +11,6 @@
     "express": "4.16.0",
     "node-fetch": "2.6.0",
     "qs": "6.5.2",
-    "follow-redirects": "1.14.0"
+    "follow-redirects": "1.16.2"
   }
 }
